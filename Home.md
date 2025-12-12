@@ -5,6 +5,6 @@
 
 <details>
 <summary>Все страницы</summary>
-<p><a href="https://github.com/romsk64/BetterF3_modified/wiki/Cool-Things">Вещи которые я добавлю</a></p>
+> <p><a href="https://github.com/romsk64/BetterF3_modified/wiki/Cool-Things">Вещи которые я добавлю</a></p>
 
 </details>
