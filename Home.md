@@ -5,6 +5,6 @@
 
 <details>
 <summary>Все страницы</summary>
-[То что я сделаю](https://github.com/romsk64/BetterF3_modified/wiki/Cool-Things)
+([То что я сделаю](https://github.com/romsk64/BetterF3_modified/wiki/Cool-Things))
 
 </details>
